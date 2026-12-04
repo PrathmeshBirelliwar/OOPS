@@ -7,7 +7,7 @@
 - **Class/Division:** FY-B.Tech, Division B
 - **Course Name:** Object Oriented Programming using C++
 - **Unit:** Unit II
-- **Programming Language:** C++
+- **Programming Language:** Cpp
 - **Repository:** OOP-Cpp-Unit-II
 
 ---
